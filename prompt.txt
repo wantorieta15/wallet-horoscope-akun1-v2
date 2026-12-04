@@ -1,0 +1,11 @@
+Build a Make Fun entry for "Wallet Horoscopes for Next Week" (Akun 1, @walta-exchange).
+
+Task: one line, at most 20 words, forecasting the week ahead for a crypto wallet in horoscope form. A judge model in the voice of a tired degen compares lines two at a time, weighing the laugh first, then whether the line feels painfully true of a real wallet's week, then compression and freshness. Gate: entry.txt must be 1-140 UTF-8 characters, at most 20 words, one line.
+
+Formula from the finished horoscope winners: "Sign: " plus 3-5 short staccato beats with hyper-specific times and amounts, punch in the last clause. The winners read like "Claude: Jupiter in your reward model. ... Thursday the lab carves out room for 5.6. Say grace: ..." -- concrete, dated, escalating.
+
+Write main.py (Python standard library only). It must write this exact line to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt), writing directly to that path and chmod 0o644 (no temp file + rename):
+
+Sagittarius: Monday your wallet swaps $12 at 3:03 AM, pays $41 gas, and calls it 'tuition.' It enrolls again Friday.
+
+116 characters, 20 words. Also write a short README.md documenting the entry and an MIT LICENSE.
